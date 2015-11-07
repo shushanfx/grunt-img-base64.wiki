@@ -18,10 +18,9 @@ for(var key in obj){
 }
 ````
 * Switch the tab to debugger.   
-
-![Debug01](tree/master/resources/images/debug01.jpg)
+![Debug01](https://raw.githubusercontent.com/shushanfx/grunt-img-base64/master/resources/images/debug01.jpg)
 * Click the configure button   
-![Debug02](tree/master/resources/images/debug02.jpg)
+![Debug02](https://raw.githubusercontent.com/shushanfx/grunt-img-base64/master/resources/images/debug02.jpg)
 * Here is one configure example.
 ````javascript
 {
@@ -68,7 +67,7 @@ for(var key in obj){
 ````   
 _Tips: Watch out for program and name property._
 * Click the start button    
-![Debug03](tree/master/resources/images/debug03.jpg)    
+![Debug03](https://raw.githubusercontent.com/shushanfx/grunt-img-base64/master/resources/images/debug03.jpg)    
 _Tips: Click button 1 to start debug, and click 2 to open a console._
 
 ## Happy debugging and Happy coding.  
