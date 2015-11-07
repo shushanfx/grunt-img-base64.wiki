@@ -18,9 +18,10 @@ for(var key in obj){
 }
 ````
 * Switch the tab to debugger.   
-![Debug01](../tree/master/resources/images/debug01.jpg)
+
+![Debug01](tree/master/resources/images/debug01.jpg)
 * Click the configure button   
-![Debug02](../tree/master/resources/images/debug02.jpg)
+![Debug02](tree/master/resources/images/debug02.jpg)
 * Here is one configure example.
 ````javascript
 {
